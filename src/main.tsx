@@ -1,0 +1,14 @@
+import React from "react";
+import { createRoot } from "react-dom/client";
+import "@fontsource-variable/nunito";
+import "./globals.css";
+import "./case-study.css";
+import "./providea.css";
+import "./speaking.css";
+import "./speaking-additions.css";
+import "./about.css";
+import "./wonderbook-video.css";
+import "./prototype-showcase.css";
+import "./computing-young.css";
+import Portfolio from "./Portfolio";
+createRoot(document.getElementById("root")!).render(<Portfolio />);

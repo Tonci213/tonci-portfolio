@@ -1,0 +1,1 @@
+@media(min-width:851px){.video-grid{grid-template-columns:repeat(2,1fr)}.video-grid article{display:flex;flex-direction:column}.video-grid .video-copy{display:flex;flex:1;flex-direction:column}.video-grid .video-copy a{margin-top:auto;padding-top:12px}}
