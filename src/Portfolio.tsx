@@ -120,6 +120,8 @@ const projects = [
   },
 ];
 
+const highlightLabels = ["Learning experience design", "Computing education", "Community impact", "Educational media", "Digital product design"];
+
 const highlightSummaries = [
   "A multi-device learning experience for children, families, and staff at Nashville Public Library.",
   "Cross-subject computing experiences that cultivate computational thinking, creativity, and digital literacy.",
@@ -373,10 +375,19 @@ export default function Home() {
                       setActiveProject(index);
                     }}
                   >
-                    <span className="highlighted-project-category">{project.tag}</span>
-                    <strong>{project.title}</strong>
-                    <span className="highlighted-project-summary">{highlightSummaries[index]}</span>
-                    <span className="highlighted-project-action">Explore project</span>
+                    <span className={`showcase-art showcase-art-${index}`} aria-hidden="true">
+                      {index === 0 && <span className="showcase-book-scene"><span className="showcase-orbit" /><span className="showcase-book"><span className="showcase-book-page"><i>✦</i><i>✧</i><i>✦</i></span><span className="showcase-book-cover"><span>WonderBook</span><em>Adventures</em><i>✷</i></span></span><span className="showcase-spark">✳</span><span className="showcase-bookmark" /></span>}
+                      {index === 1 && <span className="showcase-code"><span className="showcase-code-window"><span className="showcase-code-dots"><i/><i/><i/></span><b>&lt;/&gt;</b><span className="showcase-code-lines"><i/><i/><i/></span></span><span className="showcase-code-block">✳</span></span>}
+                      {index === 2 && <span className="showcase-community"><span className="showcase-sun"/><span className="showcase-hills"/><span className="showcase-community-book"><i/><i/></span><span className="showcase-community-rays">✦</span></span>}
+                      {index === 3 && <><img src="./project-art/jase-still.webp" alt="" /><span className="showcase-play">▶</span></>}
+                      {index === 4 && <span className="showcase-prototypes"><span className="showcase-app showcase-app-back"><i/><i/><i/></span><span className="showcase-app showcase-app-front"><i/><span><b/><b/><b/><b/></span><i/></span><span className="showcase-app-spark">✳</span></span>}
+                    </span>
+                    <span className="showcase-card-copy">
+                      <span className="highlighted-project-category">{highlightLabels[index]}</span>
+                      <strong>{project.title}</strong>
+                      <span className="highlighted-project-summary">{highlightSummaries[index]}</span>
+                      <span className="highlighted-project-action">Explore project <span aria-hidden="true">↗</span></span>
+                    </span>
                   </button>
                 ))}
               </div>
